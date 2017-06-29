@@ -1,4 +1,4 @@
-# User Guidelines for Analytics Graphs
+# User Guidelines for Analytics Graphs (written by Evgenii Pavliuk)
 
 Analytics Graphs is a learning analytics plugin (a block) for Moodle 3. It was developed by Marcelo Schmitt et al. at IFRS in Porto Alegre, Brazil. It is presently piloted in the Moodle VLE for Lapland University of Applied Sciences. With the Analytics Graphs plugin, teachers in Lapinkampus Moodle have a useful tool, with which to monitor student activity and student success in their Moodle courses. These guidelines discuss how to activate the tool and how and when to use it.
 
@@ -10,26 +10,32 @@ If the Analytics Graphs block has not already been added to your course by the e
 
 The Analytics Graphs plugin is a lower level learning analytics tool. It collects existing student activity data from Moodle and displays it in various charts. In other words, these data have always been available to teachers in Moodle, but not in easily overviewable visual form. Analytics Graphs helps you make sense of data collected from the course logs and the graded activities. The plugin offers teachers a variety of charts, with which to examine student activity in their course. Every chart can be viewed for a specific student group (if students are enrolled in Moodle groups) and can be downloaded or printed. The various pages are in order as listed:
 
-•	The Grades chart
+•	********The Grades chart********
+
 This page obtains grade results from assignments, quizzes, databases, forums, hotpot quizzes, etc., but only if student submissions in these activities have actually been graded (either automatically by Moodle or manually by a teacher)! Remember that providing grades and feedback on student work in Moodle is an important tool for engaging the student with the study environment and with the study material. If no grades are saved in Moodle, this page cannot return any data.
 Upon opening the page, the grades chart is empty. All graded tasks in which grades have actually been given, will be listed below the chart, in the order in which they were graded, and they can be selected one by one, or all together, for display in the chart. The chart displays the division of grades given in a selected activity as a so-called box plot, in which a line represents the mean grade for half the students (50 percentile) and a box the dispersion between 25% and 75% of the students while a dotted line gives the outlying lowest and highest grade (in so far as those do not fall within the box). Read more about box plots in Wikipedia.
 Carefully selecting graded activities in the course will allow a teacher to see the development of student success (as a group) over time. Obviously, this chart becomes topical later in a course when several activities have been graded. If you only have one graded task in your course, this chart loses much of its purpose.
 
-•	The Content access chart
+•	********The Content access chart********
+
 This page can list every activity and resource on the course page (including those hidden from student view) and indicate how many students have accessed any of those. In course environments with many students and lots of content this means that the page can become very big and may take long to load. Therefore, the tool offers the option to select the types of activities that you want to see displayed, thus reducing the loading time.
 Once opened the content access chart displays the selected activities in the order in which they appear in the course. For each activity a green bar indicates the number of enrolled students who have accessed the activity at least once. A red bar indicates the number of those who have not accessed the activity. Clicking the bar will list the students by name and allow you to send them all a message. For example, ahead of an important deadline, a teacher can use this page to control which of the students have not looked at a given assignment or quiz and remind them of the upcoming deadline. As another example, a teacher can use the content access page to contact students who have not visited a group choice activity (which can determine their access to group activities in the course). In a course with a linear, chronological set up of activities and resources the content access chart can provide a good impression of how many students are engaging with the material in a timely fashion and how many are lagging behind (and should be addressed).
 
-•	The Assignment submissions chart
+•	********The Assignment submissions chart********
+
 This page can list all assignments in a course in the order in which they appear on the course page. Below the chart the assignments in the course can be selected for display. A bar chart indicates per assignment how many students submitted the assignment before the deadline, how many submitted late and how many did not submit. A line graph overlays the bar charts and can indicate the trend (increasing or decreasing participation). Note that this chart can be muddled somewhat when group assignments are included in the display, since those assignments usually have one student in a group submit the group task, so that a group assignment will appear in the chart as a task with relatively few submissions. You may want to run down the list of groups in the group menu on the chart to check activity on a group by group basis for selected group assignments.
 Again, clicking the bars will allow a teacher to see which students have submitted on time and perhaps contact those who have not, in order to address their issue with the task. Naturally, the usefulness of this chart depends on how many assignments are in the course and at what points in the learning process they are staged. If you have only one big assignment at the end of the course, this chart will not provide information in a timely fashion for you to use it to influence student participation.
 
-•	The Quiz submissions chart
+•	********The Quiz submissions chart********
+
 This page looks just like the assignment submissions chart except that it lists submitted quizzes in the course.
 
-•	The Hotpot submissions chart
+•	********The Hotpot submissions chart********
+
 This page looks just like the assignment submissions chart except that it lists submitted hotpot quizzes in the course.
 
-•	The Hits distribution chart
+•	********The Hits distribution chart********
+
 This is the most versatile page that the plugin provides. It lists all the students enrolled in the course and lists their activity (by access hits) per week since the start of the course as set in the course settings (i.e. if you are re-using an existing course, make sure the start date matches the start date in SoleOPS)! If the start date is too far in the past (say a year or more) the chart will become hard to read.
 Clearly, this chart is an excellent tool to monitor student activity. It makes it easy to spot students who have not looked at any course material for the past week or two and to immediately send a tutoring message (Click the student’s name) to ask what has kept them from engaging with the course (Obviously, there needs to be content in the course for them to engage with. If your course only contains a few PDF files, the students can download those the first week and need not access the course anymore thereafter). Students who have not been active in the course at all are listed at the bottom of the page and those too can be sent an email message via a button. Note that by default this page will send a copy of each message to all teachers in the course, so if the message is for your eyes only, deselect that option!
 Clicking the student name does not only bring up the messaging tool. The pop-up window also contains tabs that display an overview of messages sent to the student before (also by other teachers!) and information about the student’s access of course content and timeliness of assignment and quiz submissions. Clicking these pie charts will list the applicable data (content accessed or not accessed; assignments submitted on time, late or not at all) and all sub charts too can be printed or exported.
